@@ -23,7 +23,7 @@ def database():
     cursor = conn.cursor()
 
     cursor.execute("SELECT * FROM employees")
-    result = cursor.fetchone()
+    result = cursor.fetchall()
 
     cursor.close()
     conn.close()

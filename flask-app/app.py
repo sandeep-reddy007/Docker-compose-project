@@ -22,7 +22,7 @@ def database():
     conn = get_db_connection()
     cursor = conn.cursor()
 
-    cursor.execute("SELECT VERSION()")
+    cursor.execute("SELECT * FROM employees")
     result = cursor.fetchone()
 
     cursor.close()

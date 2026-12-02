@@ -28,7 +28,7 @@ def database():
     cursor.close()
     conn.close()
 
-    return f"Connected to MySQL Database! Version: {result[0]}"
+    return f"Connected to MySQL Database! Version: {result}"
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
